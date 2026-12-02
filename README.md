@@ -79,7 +79,7 @@ O questionário foi estruturado de forma equilibrada, garantindo que cada área 
 Apresentação do projeto e orientações para iniciar o teste.
 
 <p align="center">
-  <img src="imagens/tela_inicial.png" width="700">
+  <img src="Imagens/tela_inicial.png" width="700">
 </p>
 
 ### Tela do questionário
@@ -87,7 +87,7 @@ Apresentação do projeto e orientações para iniciar o teste.
 Apresentação das perguntas, alternativas e barra de progresso.
 
 <p align="center">
-  <img src="imagens/tela_na_pergunta_8.png" width="700">
+  <img src="Imagens/tela_na_pergunta_8.png" width="700">
 </p>
 
 ### Tela de resultados
@@ -95,7 +95,7 @@ Apresentação das perguntas, alternativas e barra de progresso.
 Exibição das áreas profissionais de maior afinidade.
 
 <p align="center">
-  <img src="imagens/resultado.png" width="700">
+  <img src="Imagens/resultado.png" width="700">
 </p>
 
 ## 💻 Tecnologias utilizadas

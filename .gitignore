@@ -1,0 +1,12 @@
+# Arquivos executáveis
+main
+interface
+*.exe
+*.out
+
+# Arquivos de compilação
+*.o
+*.dSYM/
+
+# Arquivos do macOS
+.DS_Store

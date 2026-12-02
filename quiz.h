@@ -12,4 +12,7 @@ void registrar_resposta(int identificador);
 //Função que verifica a maior pontuação.
 int maior_pontuacao(void);
 
+//Função para identificar a área vencedora
+int contar_vencedores (void);
+
 #endif

@@ -72,6 +72,32 @@ Caso duas ou mais áreas obtenham a mesma pontuação máxima, todas elas serão
 
 O questionário foi estruturado de forma equilibrada, garantindo que cada área profissional apareça dez vezes ao longo do teste, sendo duas vezes em cada posição de alternativa (A, B, C, D e E).
 
+## 🖥️ Interface gráfica
+
+### Tela inicial
+
+Apresentação do projeto e orientações para iniciar o teste.
+
+<p align="center">
+  <img src="imagens/tela_inicial.png" width="700">
+</p>
+
+### Tela do questionário
+
+Apresentação das perguntas, alternativas e barra de progresso.
+
+<p align="center">
+  <img src="imagens/tela_na_pergunta_8.png" width="700">
+</p>
+
+### Tela de resultados
+
+Exibição das áreas profissionais de maior afinidade.
+
+<p align="center">
+  <img src="imagens/resultado.png" width="700">
+</p>
+
 ## 💻 Tecnologias utilizadas
 
 ![C](https://img.shields.io/badge/Linguagem-C-00599C?style=for-the-badge&logo=c&logoColor=white)

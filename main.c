@@ -4,8 +4,8 @@
 #include "quiz.h"
 
 int main(void) {
-    char resposta;
-    int indice;
+    char resposta, entrada[100];
+    int indice, caractere;
 
     printf("\n ---------------- ROTA VOCACIONAL ---------------- \n");
     printf("\nBem-vindo ao RotaVocacional!\n");
@@ -32,15 +32,35 @@ int main(void) {
             printf("\n%c) %s", 'A'+j, perguntas[i].alternativas[j].texto_alternativa);
         }
         //Para pegar a resposta
-        printf("\n\nRESPOSTA: ");
-        scanf(" %c", &resposta);
-        resposta = toupper(resposta); //Para deixar a resposta maiúscula.. facilita na validação que é o while
-
-        while (resposta < 'A' || resposta > 'E') { //Enquanto estiver fora de A e E.. vai pedir de novo
-            printf("\nResposta inválida! Tente novamente.\n");
+        while (1) {
             printf("\nRESPOSTA: ");
-            scanf(" %c", &resposta);
-            resposta = toupper(resposta);
+            
+            //Caso a leitura falhe, o programa encerra
+            if (fgets(entrada, sizeof(entrada), stdin) == NULL) {
+                printf("\nLeitura encerrada.\n");
+                return 1;
+            }
+
+            resposta = toupper((unsigned char) entrada[0]);
+
+             // Verifica se foi digitada apenas uma letra de A a E. Se foi, sai desse while
+            if (resposta >= 'A' && resposta <= 'E' && entrada[1] == '\n') {
+                break;
+            }
+
+            // Descarta caracteres excedentes, caso a entrada seja muito longa
+            int posicao = 0;
+
+             while (entrada[posicao] != '\n' && entrada[posicao] != '\0') {
+                posicao++;
+            }
+
+            if (entrada[posicao] == '\0') {
+                 while ((caractere = getchar()) != '\n' && caractere != EOF) {
+                }
+             }
+
+            printf("\nResposta inválida! Digite apenas uma letra de A a E.\n");
         }
         indice = resposta - 'A'; //Para converter a resposta letra para número A é 0, B é 1 ...
         registrar_resposta (perguntas[i].alternativas[indice].identificador); //vai pontuando a área da letra
